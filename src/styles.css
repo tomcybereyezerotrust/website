@@ -1,9 +1,9 @@
 :root {
-  --accent: #2454d6;            /* the single accent colour */
+  --accent: #056839;            /* logo shield green */
   --ink: #0b0d12;
   --muted: #555d6b;
   --line: #e6e8ec;
-  --soft: #f6f7f9;
+  --soft: #faf7ee;              /* logo shield cream */
   --bg: #fff;
   --radius: 16px;
   --sans: "Geist Variable", system-ui, sans-serif;
