@@ -3,7 +3,9 @@ import ContactForm from "./components/ContactForm";
 import Reveal from "./components/Reveal";
 import { nav, pillars, plan, services, site, team, testimonials, trust } from "./content";
 
-const cta = site.bookingUrl || "#contact";
+const cta = site.bookingUrl || "https://calendar.proton.me/bookings#MvCtFID_IbOZkNYIuPK1vSD4zr5ctP_fdYkv0Dj7nak=";
+// Calendar opens in a new tab; "nofollow" asks search engines not to follow the link.
+const ctaProps = site.bookingUrl ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {};
 
 const enter = (delay: number) => ({
   initial: { opacity: 0, y: 16 },
@@ -64,7 +66,7 @@ export default function App() {
               lower cyber insurance premiums — with architecture that verifies every user, every device, every time.
             </motion.p>
             <motion.div className="actions" {...enter(0.24)}>
-              <a className="btn" href={cta}>Request my complimentary assessment</a>
+              <a className="btn" href={cta} {...ctaProps}>Request my complimentary assessment</a>
               <a className="btn ghost" href="#services">See services</a>
             </motion.div>
           </div>
